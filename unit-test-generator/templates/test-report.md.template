@@ -1,0 +1,59 @@
+# {{ComponentName}} 组件测试报告
+
+## 测试概览
+
+| 项目 | 结果 |
+|------|------|
+| **测试文件** | `{{TestFileName}}` |
+| **测试时间** | {{TestTime}} |
+| **总测试数** | {{TotalTests}} |
+| **通过** | {{PassedTests}} ✅ |
+| **失败** | {{FailedTests}} ❌ |
+| **跳过** | {{SkippedTests}} ⏭️ |
+| **通过率** | {{PassRate}} |
+
+## 测试套件详情
+
+### {{TestSuiteName}}
+
+| 测试用例 | 状态 | 执行时间 |
+|----------|------|----------|
+{{#TestCases}}
+| {{TestCaseName}} | {{Status}} | {{Duration}} |
+{{/TestCases}}
+
+## 失败测试详情
+
+{{#FailedTestDetails}}
+### {{TestName}}
+
+**错误信息：**
+```
+{{ErrorMessage}}
+```
+
+**堆栈跟踪：**
+```
+{{StackTrace}}
+```
+{{/FailedTestDetails}}
+
+{{^FailedTestDetails}}
+无失败测试用例 🎉
+{{/FailedTestDetails}}
+
+## 测试覆盖建议
+
+{{CoverageSuggestions}}
+
+## 依赖安装记录
+
+```
+{{DependencyInstallLog}}
+```
+
+## 测试运行命令
+
+```bash
+{{TestCommand}}
+```

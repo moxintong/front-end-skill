@@ -1,0 +1,86 @@
+:root {
+  --theme-color: #2783f4;
+  --danger-color: #ff4d4f;
+  --success-color: #1ac458;
+  --warning-color: #faad14;
+  --theme-color-hover: #4ea7f4;
+  --theme-color-hover-light: #ecf5ff;
+  --theme-color-disabled: #a9cdfb;
+  --bg-color-theme: rgba(39, 131, 244, .1);
+  --bg-color-label: #f2f3f9;
+  --bg-color-base: #f5f7fa;
+  --text-color-1: #262a33;
+  --text-color-2: #666;
+  --text-color-3: #999;
+  --text-color-placeholder: #b3b8c2;
+  --text-color-disabled: #d1d1d1;
+  --font-size-s: 12px;
+  --font-size-m: 14px;
+  --font-size-base: 16px;
+  --font-size-l: 18px;
+  --font-size-xl: 24px;
+  --font-line-height-s: 20px;
+  --font-line-height-m: 22px;
+  --font-line-height-base: 24px;
+  --font-line-height-l: 26px;
+  --font-line-height-xl: 32px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --border-radius-s: 4px;
+  --border-radius-m: 8px;
+  --border-radius-base: 12px;
+  --border-radius-xl: 32px;
+  --border-color: #e7e8ed;
+  --separate-color-dark: #a0b3d8;
+  --separate-color-light: #e7e8ed;
+  --gap-base: 12px;
+  --gap-l: 16px;
+  --input-height: 32px;
+  --el-color-primary: #2783f4;
+  --shadow-card: 0 6px 16px rgba(39, 131, 244, .12);
+  --shadow-popover: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+@mixin typ($size) {
+  font-size: var(--font-size-#{$size});
+  line-height: var(--font-line-height-#{$size});
+}
+
+@mixin fw($weight) {
+  font-weight: var(--font-weight-#{$weight});
+}
+
+@mixin radius($r) {
+  border-radius: var(--border-radius-#{$r});
+}
+
+@mixin shadow($name) {
+  box-shadow: var(--shadow-#{$name});
+}
+
+.typ-s {
+  @include typ(s);
+}
+.typ-m {
+  @include typ(m);
+}
+.typ-base {
+  @include typ(base);
+}
+.typ-l {
+  @include typ(l);
+}
+.typ-xl {
+  @include typ(xl);
+}
+.fw-regular {
+  @include fw(regular);
+}
+.fw-medium {
+  @include fw(medium);
+}
+.fw-bold {
+  @include fw(bold);
+}
+
